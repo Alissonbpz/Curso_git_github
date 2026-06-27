@@ -1,2 +1,2 @@
 # Curso_git_github
-Primeiro repositorio do curso sobre git e github
+Primeiro repositório do curso sobre git e github
